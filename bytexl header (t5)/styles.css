@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+/* Navigation bar */
+header {
+  background-color: #0d1a7a; /* dark blue */
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00c3ff; /* bluish logo text */
+}
+.logo img {
+  height: 40px;   /* adjust size */
+  max-height: 50px;  /* prevents header from stretching */
+  width: auto;
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a:hover {
+  color: #dff70f;
+  text-decoration: underline;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+}
+
+.search-box input[type="text"] {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px 0 0 4px;  /* rounded left side only */
+  width: 200px;
+  outline: none;
+}
+
+.search-box button {
+  background: #4ad62e;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 0 4px 4px 0;  /* rounded right side only */
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #2fce2f;
+}
+
+
+/* Content placeholder */
+main {
+  padding: 40px 20px;
+  text-align: center;
+}
+main h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+main p {
+  font-size: 16px;
+  color: #333;
+}
